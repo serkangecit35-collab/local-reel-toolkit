@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.localreel-*/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+demo-media/
